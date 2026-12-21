@@ -50,7 +50,7 @@ console = "0.15"
 owo-colors = "4.3"
 walkdir = "2.3"
 ratatui = "0.26"
-crossterm = "0.27"
+crossterm = "0.29"
 shlex = "2.0"
 syntect = "5.2"
 openssl = { workspace = true, optional = true }
