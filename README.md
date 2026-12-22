@@ -561,3 +561,13 @@ Inspired by the need for better code search tools in the age of AI-assisted deve
 cargo install ck-search
 ck --sem "the code you're looking for"
 ```
+
+
+## 🤝 Contributing / 贡献
+EN: Issues and PRs are welcome.
+CN: 欢迎提交 Issue 和 PR。
+## 📄 License / 许可证
+EN: MIT License.
+CN: MIT 开源协议。
+EN: Give a star if helpful.
+CN: 有用欢迎 Star ⭐
